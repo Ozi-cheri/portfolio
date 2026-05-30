@@ -1,0 +1,175 @@
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+  background: #df8484;
+  color: white;
+  line-height: 1.6;
+}
+
+/* HEADER */
+
+header {
+  text-align: center;
+  padding: 60px 20px;
+  background: #692222;
+}
+
+.profile-photo {
+  width: 160px;
+  height: 160px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 20px;
+  border: 4px solid white;
+}
+
+h1 {
+  margin-bottom: 10px;
+  font-size: 42px;
+}
+
+.title {
+  font-size: 22px;
+  color: #f3dede;
+}
+
+.intro {
+  max-width: 700px;
+  margin: 20px auto;
+  font-size: 18px;
+}
+
+/* BUTTON */
+
+.btn {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 14px 28px;
+  background: white;
+  color: #692222;
+  text-decoration: none;
+  border-radius: 8px;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: #f3dede;
+}
+
+/* SECTIONS */
+
+section {
+  padding: 60px 20px;
+  max-width: 1000px;
+  margin: auto;
+}
+
+h2 {
+  margin-bottom: 30px;
+  font-size: 32px;
+}
+
+/* PROJECT CARDS */
+
+.project-card {
+  background: #a78686;
+  padding: 25px;
+  margin-top: 20px;
+  border-radius: 12px;
+  transition: 0.3s;
+}
+
+.project-card:hover {
+  transform: translateY(-5px);
+}
+
+.project-card a {
+  display: inline-block;
+  margin-top: 15px;
+  margin-right: 15px;
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+/* SERVICES */
+
+.services {
+  padding-top: 20px;
+}
+
+/* CONTACT */
+
+.contact {
+  text-align: center;
+  padding-bottom: 80px;
+}
+
+.contact-text {
+  margin-bottom: 20px;
+  font-size: 18px;
+}
+
+/* SOCIAL ICONS */
+
+.social-icons {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  margin-top: 25px;
+}
+
+.social-icons a {
+  width: 60px;
+  height: 60px;
+  background: #692222;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  text-decoration: none;
+  font-size: 24px;
+  transition: 0.3s;
+}
+
+.social-icons a:hover {
+  transform: translateY(-5px);
+  background: #4d1616;
+}
+
+/* FOOTER */
+
+footer {
+  text-align: center;
+  padding: 20px;
+  background: #692222;
+  margin-top: 40px;
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 768px) {
+
+  h1 {
+    font-size: 32px;
+  }
+
+  .title {
+    font-size: 18px;
+  }
+
+  .intro {
+    font-size: 16px;
+  }
+
+  .profile-photo {
+    width: 130px;
+    height: 130px;
+  }
+
+}
+
